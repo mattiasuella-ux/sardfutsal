@@ -1,90 +1,90 @@
-aggiornamento: Dopo la 4ª giornata
+aggiornamento: Dopo la 6ª giornata
 squadre:
   - team: PGS Club San Paolo
     logo: /images/logo-pgs-club-san-paolo.jpg
-    won: 3
+    won: 5
     drawn: 0
     lost: 0
-    goals_for: 20
-    goals_against: 4
+    goals_for: 28
+    goals_against: 9
     penalty: 0
   - team: Carbonia Futsal
     logo: /images/logo-carbonia-futsal.jpg
-    won: 3
+    won: 5
     drawn: 1
     lost: 0
-    goals_for: 22
-    goals_against: 5
+    goals_for: 35
+    goals_against: 8
     penalty: 0
   - team: Sard Futsal
     logo: /images/logosardfutsal.png
     won: 3
     drawn: 1
-    lost: 0
-    goals_for: 15
-    goals_against: 7
+    lost: 1
+    goals_for: 20
+    goals_against: 13
     penalty: 0
   - team: Atletico Capoterra 2025
     logo: /images/logo-atletico-capoterra.jpg
-    won: 1
+    won: 2
     drawn: 0
-    lost: 3
-    goals_for: 14
-    goals_against: 15
+    lost: 4
+    goals_for: 24
+    goals_against: 22
     penalty: 0
   - team: Mostri della Palude
     logo: /images/logo-mostri-della-palude.webp
     won: 1
-    drawn: 0
-    lost: 2
-    goals_for: 5
-    goals_against: 12
+    drawn: 1
+    lost: 3
+    goals_for: 13
+    goals_against: 22
     penalty: 0
   - team: Città di Carbonia
     logo: /images/logo-citta-di-carbonia.jpg
-    won: 3
+    won: 4
     drawn: 0
-    lost: 0
-    goals_for: 19
-    goals_against: 8
+    lost: 1
+    goals_for: 27
+    goals_against: 16
     penalty: 0
   - team: Futsal 4 Mori
     logo: /images/logo-futsal-4-mori.png
     won: 1
-    drawn: 0
-    lost: 2
-    goals_for: 18
-    goals_against: 24
+    drawn: 1
+    lost: 3
+    goals_for: 27
+    goals_against: 35
     penalty: 0
   - team: Azzurra Monserrato
     logo: /images/logo-azzurra-monserrato.png
     won: 3
-    drawn: 0
+    drawn: 1
     lost: 1
-    goals_for: 14
-    goals_against: 14
+    goals_for: 19
+    goals_against: 19
     penalty: 0
   - team: Domus Chia Calcio a 5
     logo: /images/logo-domus-chia.png
-    won: 0
-    drawn: 0
+    won: 1
+    drawn: 1
     lost: 4
-    goals_for: 10
-    goals_against: 23
+    goals_for: 20
+    goals_against: 31
     penalty: 0
   - team: Uta Calcio a 5
     logo: /images/logo-uta-calcio-a5.png
     won: 0
     drawn: 0
-    lost: 4
-    goals_for: 7
-    goals_against: 20
+    lost: 6
+    goals_for: 11
+    goals_against: 32
     penalty: 0
   - team: Sant'Elena Quartu
     logo: /images/logo-sant-elena-quartu.jpg
-    won: 1
+    won: 2
     drawn: 0
-    lost: 3
-    goals_for: 6
-    goals_against: 18
+    lost: 4
+    goals_for: 10
+    goals_against: 27
     penalty: 0
